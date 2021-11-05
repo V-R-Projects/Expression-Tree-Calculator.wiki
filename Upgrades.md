@@ -1,2 +1,3 @@
 Durante la realización del actual proyecto se requirieron algunos cambios dentro del código y varias mejoras para lograr un funcionamiento eficiente, entre ellas:
-* En lugar de hacer cada uno de los botones de la calculadora por aparte, se creó una clase para implementar el código de setLocation, setSize, entre otros comandos y solo escribirlo una vez.
+* En lugar de hacer cada uno de los botones de la calculadora por aparte, se creó una clase para implementar el código de setLocation, setSize, entre otros métodos para solo escribirlo una vez.
+* Se añadió la función que controla la recepción de paréntesis y paréntesis anidados.
